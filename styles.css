@@ -97,3 +97,13 @@ h1 { font-size: 4rem; margin-bottom: 20px; line-height: 1.1; }
     opacity: 1;
     transform: translateY(0);
 }
+
+.foto {
+    width: 150px;
+    height: 150px;
+    border: solid;
+    border-radius: 100px;
+    box-shadow: 4px 4px 50px 13px #000000;
+    border-color: #00f2fe;
+
+}
